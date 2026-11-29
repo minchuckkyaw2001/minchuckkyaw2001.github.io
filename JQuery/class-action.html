@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Action</title>
+    <style>
+        .trip {
+            color: white;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <p class="title">I want to go to Pyay.</p>
+    <button id="add-class">Add Class</button>
+    <button id="remove-class">Remove Class</button>
+    <button id="toggle-class">Toggle Class</button>
+
+    <script src="jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('#add-class').click(function(){
+                $('p').addClass('trip');
+            })
+            $('#remove-class').click(function(){
+                $('p').removeClass('trip');
+            })
+            $('#toggle-class').click(function(){
+                $('p').toggleClass('trip');
+            })
+        })
+    </script>
+</body>
+</html>

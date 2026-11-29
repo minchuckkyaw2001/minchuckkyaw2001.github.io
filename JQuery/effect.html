@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Hey, I was doing just fine before I met you
+    I drink too much and that's an issue, but I'm okay
+    Hey, you tell your friends it was nice to meet them
+    But I hope I never see them again
+    I know it breaks your heart
+    Moved to the city in a broke-down car, and
+    Four years, no calls
+    Now you're lookin' pretty in a hotel bar
+    And I-I-I can't stop
+    No, I-I-I can't stop
+    So, baby, pull me closer in the backseat of your Rover
+    That I know you can't afford, bite that tattoo on your shoulder
+    Pull the sheets right off the corner of the mattress that you stole
+    From your roommate back in Boulder, we ain't ever gettin' older
+    We ain't ever gettin' older
+    We ain't ever gettin' older
+    You look as good as the day I met you
+    I forget just why I left you, I was insane
+    Stay and play that blink-182 song
+    That we beat to death in Tucson, okay
+    I know it breaks your heart
+    Moved to the city in a broke-down car, and
+    Four years, no call
+    Now I'm lookin' pretty in a hotel bar
+    And I-I-I can't stop
+    No, I-I-I can't stop
+    So, baby, pull me closer in the backseat of your Rover
+    That I know you can't afford, bite that tattoo on your shoulder
+    Pull the sheets right off the corner of the mattress that you stole
+    From your roommate back in Boulder, we ain't ever gettin' older
+    We ain't ever gettin' older
+    We ain't ever gettin' older
+    So, baby, pull me closer in the backseat of your Rover
+    That I know you can't afford, bite that tattoo on your shoulder
+    Pull the sheets right off the corner of the mattress that you stole
+    From your roommate back in Boulder, we ain't ever gettin' older
+    We ain't ever gettin' older, no, we ain't ever gettin' older
+    We ain't ever gettin' older, no, we ain't ever gettin' older
+    We ain't ever gettin' older, we ain't ever gettin' older
+    We ain't ever gettin' older, no, we ain't ever gettin' older
+    Older
+    We ain't ever gettin' older
+    Older
+    No, we ain't ever gettin' older</p>
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+    <button id="toggle">Toggle</button>
+    <button id="fade-out">Fade Out</button>
+    <button id="fade-in">Fade In</button>
+    <button id="fade-toggle">Fade Toggle</button>
+    <button id="fade-to">Fade To</button>
+
+    <script src="jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('#hide').click(function(){
+                $('p').hide(2000); // hide (speed, call back)
+            })
+
+            $('#show').click(function(){
+                $('p').show('slow');
+            })
+
+            $('#toggle').click(function(){
+                $('p').toggle(1000);
+            })
+
+            $('#fade-out').click(function(){
+                $('p').fadeOut(3000);
+            })
+
+            $('#fade-in').click(function(){
+                $('p').fadeIn(3000);
+            })
+
+            $('#fade-toggle').click(function(){
+                $('p').fadeToggle(3000);
+            })
+
+            $('#fade-to').click(function(){
+                $('p').fadeTo(2000, 0.1);
+            })
+        })
+    </script>
+</body>
+</html>

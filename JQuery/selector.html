@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector</title>
+</head>
+<body>
+    <h1>jQuery is funny</h1>
+    <button id="click">Click</button>
+    <p id="p-id">This is p id</p>
+    <p id="p-select">This is p select</p>
+    <p class="p-class">This is p class 1.</p>
+    <p class="p-class">This is p class 2.</p>
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#click").click(function(){
+                $('p').hide(function(){
+                    alert("p elements hidden");
+                });
+            })
+
+            $('#p-id').click(function(){
+                $('.p-class').hide();
+            })
+
+            $('#p-select').click(function(){
+                $(this).hide();
+            })
+        })
+    </script>
+</body>
+</html>
