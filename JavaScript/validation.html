@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation</title>
+</head>
+<body>
+    <form action="login.php" onsubmit="return checkValidation()">
+        <label for="email">Email</label><br>
+        <input type="email" name="email" id="email">
+        <span id="emailError"></span>
+        <br><br>
+
+        <label for="password">Password</label><br>
+        <input type="password" name="password" id="password">
+        <span id="passwordError"></span>
+        <br><br>
+        
+        <button type="submit">Login</button>
+    </form>
+
+    <script>
+        function checkValidation(){
+            // get input data
+            let email = document.getElementById('email').value;
+            let password = document.getElementById('password').value;
+            console.log(email);
+            console.log(password);
+            let isValid = true;
+
+            if(email == ""){
+                document.getElementById('email').setAttribute('style','border: 1px solid red;');
+                document.getElementById('emailError').innerText = "Email is required";
+                document.getElementById('emailError').setAttribute('style','color: red;');
+                isValid = false;
+            }else{
+                document.getElementById('email').removeAttribute('style');
+                document.getElementById('emailError').innerText = "";
+            }
+            if(password == ""){
+                document.getElementById('password').setAttribute('style','border: 1px solid red;');
+                document.getElementById('passwordError').innerText = "Password is required";
+                document.getElementById('passwordError').setAttribute('style','color: red;');
+                isValid = false;
+            }else{
+                document.getElementById('password').removeAttribute('style');
+                document.getElementById('passwordError').innerText = "";
+            }
+            return isValid;
+        }
+    </script>
+</body>
+</html>
