@@ -1,6 +1,6 @@
 $(document).ready(function(){
     $('.customer-logos').slick({
-        slideToShow: 6,
+        slidesToShow: 6,
         slidesToScroll: 1,
         autoplay: true,
         autoplaySpeed: 1500,
@@ -8,19 +8,14 @@ $(document).ready(function(){
         dots: false,
         pauseOnHover: false,
         responsive: [{
-            breakpoint: 966,
-            settings: {
-                slidesToShow: 5
-            }
-        },{
             breakpoint: 768,
             settings: {
                 slidesToShow: 4
             }
-        },{
+        }, {
             breakpoint: 520,
             settings: {
-                slideToShow: 3
+                slidesToShow: 3
             }
         }]
     });
